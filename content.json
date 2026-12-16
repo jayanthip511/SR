@@ -1,71 +1,104 @@
 {
-  "brand": {
-    "name": "SAR AI Agent Studio",
-    "tagline_en": "Smart AI Agents. Natural Business Growth.",
-    "tagline_te": "స్మార్ట్ AI ఏజెంట్స్‌తో మీ బిజినెస్‌ను మరింత సులభంగా పెంచుకోండి."
-  },
+  "brand": "SRAIAGentStudio",
   "services": [
     {
-      "en": "AI Voice Agent",
-      "te": "AI వాయిస్ ఏజెంట్",
+      "icon": "🎙️",
+      "name": "Voice Agent",
       "price": "₹30,000",
-      "desc": "Answers calls, handles common questions and captures enquiries."
+      "description": "A voice assistant for routine customer questions and basic conversations, when configured for your business.",
+      "telugu": "కస్టమర్ల సాధారణ ప్రశ్నలకు వాయిస్ ద్వారా సమాధానాలు ఇవ్వడంలో సహాయం."
     },
     {
-      "en": "AI Enquiry Agent",
-      "te": "AI ఎంక్వైరీ ఏజెంట్",
+      "icon": "💬",
+      "name": "Enquiry Agent",
       "price": "₹15,000",
-      "desc": "Responds to customer enquiries across business channels."
+      "description": "Answers website enquiries about your services, prices and common questions, and guides visitors to contact you.",
+      "telugu": "మీ సేవలు, ధరలు, సాధారణ ప్రశ్నలకు సమాధానాలు ఇచ్చి enquiry చేయడానికి మార్గనిర్దేశం."
     },
     {
-      "en": "Lead & Follow-up Agent",
-      "te": "లీడ్ & ఫాలో-అప్ ఏజెంట్",
+      "icon": "📈",
+      "name": "Leads & Follow-up Agent",
       "price": "₹20,000",
-      "desc": "Organises leads and supports timely follow-ups."
+      "description": "Supports lead organisation and follow-up workflows when connected to the required tools.",
+      "telugu": "వచ్చిన leads ను నిర్వహించడానికి, follow-up ప్రక్రియను సులభం చేయడానికి సహాయం."
     },
     {
-      "en": "Social Media Agent",
-      "te": "సోషల్ మీడియా ఏజెంట్",
+      "icon": "📱",
+      "name": "Social Media Agent",
       "price": "₹25,000",
-      "desc": "Supports content planning, captions and social workflows."
+      "description": "Helps prepare content ideas, captions and social media drafts. Publishing needs platform integration.",
+      "telugu": "సోషల్ మీడియా పోస్టుల ఆలోచనలు, captions మరియు content తయారీలో సహాయం."
     },
     {
-      "en": "AI Agents & Automation",
-      "te": "AI ఏజెంట్స్ & ఆటోమేషన్",
+      "icon": "⚙️",
+      "name": "Complete AI Agent & Automation",
       "price": "₹50,000",
-      "desc": "Connects business tasks into streamlined workflows."
+      "description": "A combined package for multiple AI-agent and automation requirements. Exact scope is agreed before work begins.",
+      "telugu": "అనేక AI Agents మరియు automation అవసరాలకు కలిపిన ప్యాకేజ్."
     }
   ],
-  "businesses": [
+  "benefits": [
     {
-      "en": "Dental & Healthcare Clinics",
-      "te": "డెంటల్ & హెల్త్‌కేర్ క్లినిక్స్",
-      "image": "assets/clinic.svg",
-      "desc": "Appointment enquiries, reminders and patient FAQs."
+      "title": "Faster replies",
+      "detail": "Answer common customer questions more consistently.",
+      "telugu": "కస్టమర్ల సాధారణ ప్రశ్నలకు వేగంగా సమాధానాలు."
     },
     {
-      "en": "Real Estate",
-      "te": "రియల్ ఎస్టేట్",
-      "image": "assets/real_estate.svg",
-      "desc": "Property enquiries, lead qualification and visit follow-ups."
+      "title": "Less repetitive work",
+      "detail": "Reduce repeated manual responses and routine tasks.",
+      "telugu": "మళ్లీ మళ్లీ చేసే పనుల సమయం తగ్గుతుంది."
     },
     {
-      "en": "Education & Coaching",
-      "te": "ఎడ్యుకేషన్ & కోచింగ్",
-      "image": "assets/education.svg",
-      "desc": "Course details, admission enquiries and class reminders."
+      "title": "Organised enquiries",
+      "detail": "Guide visitors to share the details your business needs.",
+      "telugu": "కస్టమర్ enquiry వివరాలను క్రమబద్ధంగా సేకరించడంలో సహాయం."
     },
     {
-      "en": "Salons & Wellness",
-      "te": "సెలూన్స్ & వెల్‌నెస్",
-      "image": "assets/salon.svg",
-      "desc": "Service enquiries, bookings and customer follow-ups."
+      "title": "After-hours support",
+      "detail": "A deployed agent can answer common questions when your team is unavailable.",
+      "telugu": "టీమ్ అందుబాటులో లేనప్పుడు కూడా సాధారణ ప్రశ్నలకు సమాధానాలు."
     },
     {
-      "en": "Retail & E-commerce",
-      "te": "రిటైల్ & ఈ-కామర్స్",
-      "image": "assets/retail.svg",
-      "desc": "Product questions, order updates and customer support."
+      "title": "Follow-up support",
+      "detail": "Help with reminders and follow-up steps when integrations are configured.",
+      "telugu": "సరైన integrations ఉంటే follow-up పనులకు సహాయం."
+    },
+    {
+      "title": "Content assistance",
+      "detail": "Prepare social media ideas and draft captions more efficiently.",
+      "telugu": "సోషల్ మీడియా content తయారీ సులభం."
+    }
+  ],
+  "business_examples": [
+    {
+      "name": "Dental & Healthcare Clinics",
+      "description": "Handle general service enquiries and appointment requests.",
+      "telugu": "సేవల వివరాలు, appointment enquiries.",
+      "image": "assets/dental.svg"
+    },
+    {
+      "name": "Real Estate",
+      "description": "Respond to basic property questions and collect buyer enquiries.",
+      "telugu": "ప్రాపర్టీ వివరాలు, buyer enquiries.",
+      "image": "assets/realestate.svg"
+    },
+    {
+      "name": "Education & Coaching",
+      "description": "Explain courses, batches and fee information provided by the centre.",
+      "telugu": "కోర్సులు, బ్యాచ్‌లు, ఫీజుల వివరాలు.",
+      "image": "assets/education.svg"
+    },
+    {
+      "name": "Salons & Wellness",
+      "description": "Share service details and collect booking requests.",
+      "telugu": "సేవల వివరాలు, booking requests.",
+      "image": "assets/salon.svg"
+    },
+    {
+      "name": "Retail & E-commerce",
+      "description": "Answer product and order FAQs using accurate connected business data.",
+      "telugu": "ఉత్పత్తులు, ఆర్డర్ల సాధారణ ప్రశ్నలు.",
+      "image": "assets/retail.svg"
     }
   ]
 }
